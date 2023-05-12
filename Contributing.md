@@ -47,6 +47,6 @@ These are our current reviewers. Please feel free to contact us with any questio
 ## Licensing
 
 The copyright of all data in this repository - including any merged user contributions -
-is owned by James Dabbs and licensed for free public use under
+is owned by Steven Clontz and James Dabbs and licensed for free public use under
 [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
 Please see [LICENSE.md](https://github.com/pi-base/data/blob/master/LICENSE.md) for details.
