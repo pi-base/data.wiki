@@ -54,10 +54,9 @@ and use that as your citation.
 The golden rules:
 
 - New volunteers should be especially encouraged and thanked for their contributions.
-- Contributions that add accurate mathematical knowledge to the pi-Base should be merged
-  as soon as possible.
-  - If the PR is mathematically correct and adds new knowledge to the pi-Base,
-    but nonetheless could be improved (e.g. a better choice of naming, a more
+- Contributions that add verifyable mathematical knowledge to the pi-Base with appropriate
+  references should be merged as soon as possible.
+  - If the PR could nonetheless could be improved (e.g. a better choice of naming, a more
     useful description), those improvements should be proposed in a separate issue/PR
     (whether by encouraging the original contirbutor, or directly by the reviewer).
 - If minor errors (e.g. typos) are found, the reviewer can edit the PR
