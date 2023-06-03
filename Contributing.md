@@ -5,6 +5,8 @@ You'll need to log in or [join GitHub](https://www.github.com/join/) to contribu
 Not sure where to begin? Head over to our [Discussion board](https://github.com/pi-base/data/discussions) and start a new thread!
 We're always happy to have new community members join the conversation.
 
+[Here is the thread for discussing these guidelines in particular.](https://github.com/pi-base/data/discussions/322)
+
 ## Opening an Issue
 
 If you have a specific improvement you'd like to see made to the pi-Base, you can always
