@@ -81,6 +81,10 @@ https://topology.pi-base.org/dev
 
 ![image](https://github.com/pi-base/data/assets/1559632/2e1f838a-d449-46b1-b5ed-54ba26cc1fe6)
 
+At this point, you can approve and merge the original pull request, request that the contributor
+make changes to their pull request, or close their pull request and re-open a new pull request
+with the branch owned by pi-base to continue the contribution there (where it will be
+built and previewed).
 
 ## Reviewing Checklist
 
