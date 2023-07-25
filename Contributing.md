@@ -23,12 +23,13 @@ implement your improvement.
 
 To add a pull request implementing any changes to the repository, [fork](https://github.com/pi-base/data/fork)
 this project to your own account, which creates a copy of <https://github.com/pi-base/data/> to
-something like <https://github.com/StevenClontz/data/>.
+something like <https://github.com/StevenClontz/pibase-data/>.
 
-The easiest way to edit your fork of the repository is to use GitHub.dev.
-For example, if your fork is located at <https://github.com/StevenClontz/data>, you can edit the URL to say
-<https://github.dev/StevenClontz/data>. This opens a file editor in your web browser where you can make
-whatever changes you'd like. Then you can "commit and push" those changes to save them to your fork.
+The easiest way to edit your fork of the repository is to use GitHub.**dev**.
+For example, if your fork is located at <https://github.com/StevenClontz/pibase-data>, you can either edit the URL to say
+<https://github.dev/StevenClontz/pibase-data> (note the `.dev`), or press the period key on your physical keyboard
+while viewing the repository to be redirected automatically. This opens a file editor in your web browser where you can make
+whatever changes you'd like. Then you can "commit & push" those changes to your fork.
 
 ![image](https://github.com/pi-base/data/assets/1559632/3306fed3-9ac0-4b47-845b-feb6b324dc5f)
 
@@ -37,19 +38,49 @@ and naming, and read below on information about references, our review criteria,
 
 Once you're happy with your changes, you can
 [open up all pull request for review](https://help.github.com/articles/creating-a-pull-request-from-a-fork/).
-This will run some automatic checks to make sure your changes don't have any syntax errors or introduce
-any contradictions. Then one of our volunteer reviewers will check your work and discuss the proposed changes
+Then one of our volunteer reviewers will check your work and discuss the proposed changes
 and any required effort necessary before they can be merged into the main data repository.
 
 ## References
 
-When possible, contributions should reference a peer-reviewed publication, along with a Mathematical Reviews link
+Contributions should generally reference a peer-reviewed publication, along with a Mathematical Reviews link
 or DOI link. Sometimes Wikipedia references are also appropriate.
 
 pi-Base is not a forum for peer review, so
 to contribute improvements not directly reflected in the literature, we encourage you to ask (and self-answer
 if necessary) an appropriate question on either <https://math.stackexchange.com/> or <https://mathoverflow.net/>,
 and use that as your citation.
+
+## Managing pull request branches
+
+Currently the pi-Base automatically compiles a preview of each branch on the `pi-base/data` repository.
+This does not include branches opened on forks of the repository (to prevent compiling untrusted data which
+could have unwanted or illegal content). So after a pull request is seen to be legitimate, a reviewer
+may duplicate the content of a pull request to a new branch via these steps.
+
+First, use GitHub.dev to open the pull request.
+
+![image](https://github.com/pi-base/data/assets/1559632/1d3446a9-ae93-45d1-b815-17ca87de5e9a)
+
+![image](https://github.com/pi-base/data/assets/1559632/b72ad1a2-a7eb-4a9f-b851-e4446297d239)
+
+Then use the bottom toolbar to create a new branch based on the PR.
+
+![image](https://github.com/pi-base/data/assets/1559632/a5a1e93f-da85-4b4a-a6c7-b286cdf56b6e)
+
+Back at github.com you can see the new branch and confirm it compiled.
+
+![image](https://github.com/pi-base/data/assets/1559632/6992fd49-87f9-4e2f-b557-6a60845d8369)
+
+![image](https://github.com/pi-base/data/assets/1559632/4aa18441-d3f0-4ddb-93c7-b8310dd13dc8)
+
+You can now also use the new branch name you created to preview the pull request at
+https://topology.pi-base.org/dev
+
+![image](https://github.com/pi-base/data/assets/1559632/7a7e425c-3930-4b90-b449-2140afe72850)
+
+![image](https://github.com/pi-base/data/assets/1559632/2e1f838a-d449-46b1-b5ed-54ba26cc1fe6)
+
 
 ## Reviewing Checklist
 
