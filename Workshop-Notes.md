@@ -16,7 +16,10 @@ Email your username to me at <steven@clontz.org> during the workshop and I'll ad
 
 Reviewing can be done by just reading a "pull request", checking it against the pi-Base app, and clicking green buttons, all in your web browser.
 
-Sample review: https://github.com/pi-base/data/pull/571
+Sample reviews: 
+
+- https://github.com/pi-base/data/pull/571
+- https://github.com/pi-base/data/pull/580
 
 ## Another way: add content!
 
