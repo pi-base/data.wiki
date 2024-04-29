@@ -1,4 +1,4 @@
-To insert special characters that are not on your keyboard, here are some methods.
+To insert special (non-mathematical) characters that are not on your keyboard, here are some methods.
 
 ## Windows
 
