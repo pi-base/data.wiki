@@ -1,5 +1,9 @@
 You'll need to log in or [join GitHub](https://www.github.com/join/) to contribute.
 
+## Video tutorial
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-us3rzXjGFk?si=e-JXW6OoKndhNo84" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ## Discussions
 
 Not sure where to begin? Head over to our [Discussion board](https://github.com/pi-base/data/discussions) and start a new thread!
