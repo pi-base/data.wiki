@@ -2,7 +2,9 @@ You'll need to log in or [join GitHub](https://www.github.com/join/) to contribu
 
 ## Video tutorial
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-us3rzXjGFk?si=e-JXW6OoKndhNo84" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![screenshot of video](https://i3.ytimg.com/vi/-us3rzXjGFk/hqdefault.jpg)](https://www.youtube.com/watch?v=-us3rzXjGFk)
+
+[View on YouTube](https://www.youtube.com/watch?v=-us3rzXjGFk)
 
 ## Discussions
 
