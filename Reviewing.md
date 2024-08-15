@@ -38,11 +38,14 @@ built and previewed).
 The golden rules:
 
 - New volunteers should be especially encouraged and thanked for their contributions.
-- Contributions that add verifyable mathematical knowledge to the pi-Base with appropriate
+- Contributions that add verifiable mathematical knowledge to the pi-Base with appropriate
   references should be merged as soon as possible.
   - If the PR could nonetheless could be improved (e.g. a better choice of naming, a more
     useful description), those improvements should be proposed in a separate issue/PR
-    (whether by encouraging the original contirbutor, or directly by the reviewer).
+    (whether by encouraging the original contributor, or directly by the reviewer).
+  - If the result is not directly addressed by a source, it can be proven in the description
+    provided that the proof is immediate. Otherwise, opening a Q&A on e.g. Math.StackExchange
+    is likely appropriate (and that `mathse` reference should be used on $\pi$-Base).
 - If minor errors (e.g. typos) are found, the reviewer can edit the PR
   directly before accepting and merging the PR.
 
@@ -57,6 +60,9 @@ to ensure high-quality automated deductions.
 
 - The property should be of interest to researchers, whether it appears in the peer-reviewed literature
   or another scholarly venue such as MathOverflow.
+- If the definition of a property depends on other properties, they should be cited using `{Pxyz}` in
+  the description, assuming they exist. If they don't exist, these dependent properties should be
+  added before or alongside the new property.
 - The contribution should also include added traits and/or theorems that allows the pi-Base to deduce
   whether or not this property holds for multiple spaces.
 
