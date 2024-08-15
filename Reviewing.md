@@ -85,3 +85,9 @@ to ensure high-quality automated deductions.
     will point this out.
 - If a new theorem makes other theorems redundant, consider whether the other theorems should instead
   be edited to be generalized.
+- We like for theorems to be generalized when possible (e.g. assume regular, not $T_3$). But this
+  should be considered on balance with usage in the literature (if the result is only cared about in
+  the context of "assume all spaces are Hausdorff", then it's fine to have the technically weaker result).
+  - Put another way, it's okay to accept a contribution of "$T_3$ and P implies Q" even when the result
+    could be improved to "regular and P implies Q". But this does not mean we should reject a later
+    improvement of the result to say "regular and P implies Q" if a contributor suggests doing so.
