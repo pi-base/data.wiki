@@ -61,7 +61,7 @@ to ensure high-quality automated deductions.
 - The property should be of interest to researchers, whether it appears in the peer-reviewed literature
   or another scholarly venue such as MathOverflow.
 - If the definition of a property depends on other properties, they should be cited using `{Pxyz}` in
-  the description, assuming they exist. If they don't exist, these dependent properties should be
+  the description, assuming they exist. If they don't exist, these other properties should be
   added before or alongside the new property.
 - The contribution should also include added traits and/or theorems that allows the pi-Base to deduce
   whether or not this property holds for multiple spaces.
