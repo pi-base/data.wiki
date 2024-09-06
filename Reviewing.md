@@ -53,7 +53,7 @@ Contributions that edit/add a "trait" (pair of an existing space/property) are t
 unless the trait is already deduced by existing theorems.
 
 Since there are infinitely-many possible spaces and properties, the introduction of new spaces and
-properites have a higher bar to meet. Likewise, we have some requirements on new theorems in order
+properties have a higher bar to meet. Likewise, we have some requirements on new theorems in order
 to ensure high-quality automated deductions.
 
 ### Requirements for a new property
@@ -64,7 +64,8 @@ to ensure high-quality automated deductions.
   the description, assuming they exist. If they don't exist, these other properties should be
   added before or alongside the new property.
 - The contribution should also include added traits and/or theorems that allows the pi-Base to deduce
-  whether or not this property holds for multiple spaces.
+  whether or not this property holds for multiple spaces (or there should be plans to do so in future
+  contributions).
 
 ### Requirements for a new space
 
