@@ -69,12 +69,16 @@ to ensure high-quality automated deductions.
 
 ### Requirements for a new space
 
-- The space should be of interest to researchers, whether it appears in the peer-reviewed literature
-  or another scholarly venue such as MathOverflow.
-- The space should generally provide an example/counter-example that is not currently represented
+At least one of the folowing should be satisfied.
+
+- The space is of interest to researchers, preferably appearing in a textbook or
+  the peer-reviewed literature.
+- The space provides an example/counter-example that is not currently represented
   in the pi-Base (e.g. it is a space that is X and Y but not Z, and the pi-Base does not already
   know of such an example). So the contribution should include sufficient traits/theorems to
   provide this.
+- The space provides a convenient characterization of another space (e.g. [S199](https://topology.pi-base.org/spaces/S000199)
+  was introduced to define [S44](https://topology.pi-base.org/spaces/S000044) as a product).
 
 ### Requirements for a new theorem
 
