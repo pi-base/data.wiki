@@ -67,13 +67,8 @@ and use that as your citation.
 
 ## Reviewers
 
-These are our current reviewers. Please feel free to contact us with any questions
-via our [Discussion board](https://github.com/pi-base/data/discussions).
-
-- Chris Caruvana, @ccaruvana
-- Steven Clontz, @StevenClontz
-- Patrick Rabau, @prabau
-- Lynne Yengulalp, @lyengulalp
+Once you have been invited to help maintain the pi-Base (usually after one or two accepted pull requests)
+you are also welcome to help review new contributions!
 
 Info for reviewers is at [this page](https://github.com/pi-base/data/wiki/Reviewing). 
 
