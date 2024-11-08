@@ -35,7 +35,12 @@ The easiest way to edit your fork of the repository is to use GitHub.**dev**.
 For example, if your fork is located at <https://github.com/StevenClontz/pibase-data>, you can either edit the URL to say
 <https://github.dev/StevenClontz/pibase-data> (note the `.dev`), or press the period key on your physical keyboard
 while viewing the repository to be redirected automatically. This opens a file editor in your web browser where you can make
-whatever changes you'd like. Then you can "commit & push" those changes to your fork.
+whatever changes you'd like. 
+
+It's good to change the branch name from `main` to something like
+`UserName/describe-your-contribution`. (Please do not use the `|` character or anything else
+that is not allowed in a Windows filename.)
+Then you can "commit & push" your changes to that branch on your fork.
 
 ![image](https://github.com/pi-base/data/assets/1559632/3306fed3-9ac0-4b47-845b-feb6b324dc5f)
 
@@ -46,6 +51,9 @@ Once you're happy with your changes, you can
 [open up all pull request for review](https://help.github.com/articles/creating-a-pull-request-from-a-fork/).
 Then one of our volunteer reviewers will check your work and discuss the proposed changes
 and any required effort necessary before they can be merged into the main data repository.
+
+After you've made one or two contributions, you will likely be invited to make branches directly
+on the pi-base/data repository, so they are available to preview using https://topology.pi-base.org/dev
 
 ## References
 
