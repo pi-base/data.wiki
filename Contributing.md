@@ -74,7 +74,9 @@ Info for reviewers is at [this page](https://github.com/pi-base/data/wiki/Review
 
 ## Licensing
 
-The copyright of all data in this repository - including any merged user contributions -
+The copyright of all data in this repository
 is owned by Steven Clontz and James Dabbs and licensed for free public use under
-[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). By contributing to the pi-Base,
+you agree that you grant Steven Clontz and James Dabbs an unlimited non-exclusive license
+to use your contribution as part of the pi-Base data repository.
 Please see [LICENSE.md](https://github.com/pi-base/data/blob/master/LICENSE.md) for details.
