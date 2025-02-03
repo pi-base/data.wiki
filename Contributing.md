@@ -2,9 +2,9 @@ You'll need to log in or [join GitHub](https://www.github.com/join/) to contribu
 
 ## Video tutorial
 
-[![screenshot of video](https://i3.ytimg.com/vi/-us3rzXjGFk/hqdefault.jpg)](https://www.youtube.com/watch?v=-us3rzXjGFk)
+[![screenshot of video](https://github.com/user-attachments/assets/2df47307-8edc-4b9c-b322-8a12d3669df3)](https://www.youtube.com/watch?v=5xkn3itId_Y)
 
-[View on YouTube](https://www.youtube.com/watch?v=-us3rzXjGFk)
+[View on YouTube](https://www.youtube.com/watch?v=5xkn3itId_Y)
 
 ## Discussions
 
