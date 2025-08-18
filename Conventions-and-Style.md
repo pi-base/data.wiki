@@ -11,3 +11,22 @@ See e.g. [wikipedia](https://en.wikipedia.org/wiki/Separation_axiom#Main_definit
 If a property is named "locally `P`", then that means that every point in the space has a neighborhood base satisfying P for every member of the base. On the other hand, some authors define "locally `P`" to mean there is a single neighborhood satisfying `P` for each point. These definitions are occasionally equivalent (e.g. locally metrizable), but are not equivalent in general (e.g. locally compact). See [this issue](https://github.com/pi-base/data/issues/42) for discussion.
 
 Use "locally P" when there's a basis of P neighborhoods, and (when not equivalent) use "weakly locally P" when there's a single P neighborhood.
+
+# Meta-properties
+
+At this moment $\pi$-Base does not support *meta properties* but we collect them on property pages for the use in proofs and also for the visitors as additional mathematical facts. Below you can find the list of currenlty tracked meta-properties and their standarised phrasing:
+
+1. This property is hereditary.
+1. This property is hereditary with respect to open sets.
+1. This property is hereditary with respect to closed sets.
+1. $X$ satisfies this property iff its Kolmogorov quotient $\mathrm{Kol}(X)$ does.
+
+1. This property is preserved by arbitrary disjoint unions.
+1. This property is preserved by countable products.
+
+On some occasions also analogous negative statements (e.g. *This property is not hereditary with respect to open subsets.*) may be of interest.
+Of course whenever property is said to be hereditary with respect to e.g. open subsets, it means it is not hereditary in general.
+
+*note that the list may not be complete*
+
+See also the thread #1071.
