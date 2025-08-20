@@ -22,6 +22,7 @@ At this moment $\pi$-Base does not support *meta properties* but we collect them
 1. $X$ satisfies this property iff its Kolmogorov quotient $\mathrm{Kol}(X)$ does.
 
 1. This property is preserved by arbitrary disjoint unions.
+1. This property is preserved by $\Sigma$-products
 1. This property is preserved by countable products.
 
 On some occasions also analogous negative statements (e.g. *This property is not hereditary with respect to open subsets.*) may be of interest.
@@ -29,4 +30,11 @@ Of course whenever property is said to be hereditary with respect to e.g. open s
 
 *note that the list may not be complete*
 
-See also the thread #1071.
+See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
+
+
+# References
+
+When referencing the literature we shall use **zbMath** references whenever possible.
+Appropriete modification of old files is dviced (upon editing them)
+e.g. the reference to *Counterexamples in topology* should be switched from the DOI to `zb:0386.54001`.
