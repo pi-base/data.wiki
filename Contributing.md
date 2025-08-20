@@ -59,6 +59,7 @@ on the pi-base/data repository, so they are available to preview using https://t
 
 Contributions should generally reference a peer-reviewed publication, along with a Mathematical Reviews link
 or DOI link. Sometimes Wikipedia references are also appropriate.
+The recommended form of reference to a publication is [zbMath](https://zbmath.org/) link.
 
 pi-Base is not a forum for peer review, so
 to contribute improvements not directly reflected in the literature, we encourage you to ask (and self-answer
