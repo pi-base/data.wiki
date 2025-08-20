@@ -38,3 +38,4 @@ See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
 When referencing the literature we shall use **zbMath** references whenever possible.
 Appropriete modification of old files is dviced (upon editing them)
 e.g. the reference to *Counterexamples in topology* should be switched from the DOI to `zb:0386.54001`.
+Note that this requires change in the `refs` header and the links in text `{{doi: ... }}`.
