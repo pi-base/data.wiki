@@ -19,7 +19,9 @@ At this moment $\pi$-Base does not support *meta properties* but we collect them
 1. This property is hereditary.
 1. This property is hereditary with respect to open sets.
 1. This property is hereditary with respect to closed sets.
+
 1. $X$ satisfies this property iff its Kolmogorov quotient $\mathrm{Kol}(X)$ does.
+1. This property is preserved by quotient maps.
 
 1. This property is preserved by arbitrary disjoint unions.
 1. This property is preserved by $\Sigma$-products
