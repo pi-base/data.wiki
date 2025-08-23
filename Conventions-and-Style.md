@@ -30,7 +30,7 @@ At this moment $\pi$-Base does not support *meta properties* but we collect them
 On some occasions also analogous negative statements (e.g. *This property is not hereditary with respect to open subsets.*) may be of interest.
 Of course whenever property is said to be hereditary with respect to e.g. open subsets, it means it is not hereditary in general.
 
-*note that the list may not be complete*
+*note that the list may not be complete; contributors are invited to extpand it*
 
 See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
 
