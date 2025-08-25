@@ -14,7 +14,7 @@ Use "locally P" when there's a basis of P neighborhoods, and (when not equivalen
 
 # Meta-properties
 
-At this moment $\pi$-Base does not support *meta properties* but we collect them on property pages for the use in proofs and also for the visitors as additional mathematical facts. Below you can find the list of currenlty tracked meta-properties and their standarised phrasing:
+At this moment $\pi$-Base does not support *meta-properties* but we collect them on property pages for the use in proofs and also for the visitors as additional mathematical facts. Below you can find the list of currently tracked meta-properties and their standardised phrasing:
 
 1. This property is hereditary.
 1. This property is hereditary with respect to open sets.
@@ -27,17 +27,21 @@ At this moment $\pi$-Base does not support *meta properties* but we collect them
 1. This property is preserved by $\Sigma$-products
 1. This property is preserved by countable products.
 
-On some occasions also analogous negative statements (e.g. *This property is not hereditary with respect to open subsets.*) may be of interest.
-Of course whenever property is said to be hereditary with respect to e.g. open subsets, it means it is not hereditary in general.
+1. This property is preserved by any finer topology.
+1. This property is preserved by any coarser topology.
 
-*note that the list may not be complete; contributors are invited to extpand it*
+If the justification is non-trivial, it is good to provide a reference (in parentheses after the meta-property).  If the justification is straightforward, there is no need to provide one.
+
+On some occasions analogous negative statements (e.g. *This property is not hereditary with respect to open sets*) may be of interest.
+Of course whenever a property is said to be hereditary with respect to e.g. open sets, it usually means it is not hereditary in general.
+
+*Note that the list may not be complete; contributors are invited to expand it.*
 
 See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
 
-
 # References
 
-When referencing the literature we shall use **zbMath** links whenever possible. Especially when the zbMath entry provides the DOI.
-Appropriete modification of old files is adviced (upon editing them)
+When referencing the literature we shall use **zbMath** links whenever possible, especially when the zbMath entry provides the DOI.
+Appropriate modification of old files is advised (upon editing them);
 e.g. the reference to *Counterexamples in topology* should be switched from the DOI to `zb:0386.54001`.
 Note that this requires change in the `refs` header and the links in text `{{doi: ... }}`.
