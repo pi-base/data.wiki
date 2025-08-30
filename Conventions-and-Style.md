@@ -1,3 +1,7 @@
+# Notation
+
+In property descriptions and in proofs of theorems, we often $X$ to implicitly denote the space being discussed.
+
 # Separation axioms
 
 For the separation axioms, `T_n ⇒ T_m` whenever `n ≥ m`. 
