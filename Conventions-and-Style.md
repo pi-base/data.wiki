@@ -43,6 +43,12 @@ Of course whenever a property is said to be hereditary with respect to e.g. open
 
 See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
 
+### Notation advices
+
+- Whenever dealing with intervals and **pairs** (tuples), the latter should be better denoted by $\langle x, y\rangle$ (`\langle` and `rangle`) than $(x,y)$.
+If there is no need to care about the intervals, standard pair notation can be used.
+- For open covers the `\mathscr` font is commonly used.
+
 # References
 
 When referencing the literature we shall use **zbMath** links whenever possible, especially when the zbMath entry provides the DOI.
