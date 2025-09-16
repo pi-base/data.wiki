@@ -30,6 +30,7 @@ At this moment $\pi$-Base does not support *meta-properties* but we collect them
 1. This property is preserved by arbitrary disjoint unions.
 1. This property is preserved by $\Sigma$-products
 1. This property is preserved by countable products.
+1. This property is preserved by arbitrary products.
 
 1. This property is preserved in any finer topology.
 1. This property is preserved in any coarser topology.
