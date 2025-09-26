@@ -5,9 +5,9 @@ On this page we provide some practical information about the format of data file
 Each entry (data file) starts with the header providing essential information about the space, poperty or theorem
 allowing it to be used in the deduction engine. Header starts and ends with the line containing just `---`.
 Usually after the header there is also a blank line in the file.
-In general, any entry in the header starts with name ended by a colon and the value after an abligatory space.
+In general, any entry in the header starts with a tag followed by a colon and the value after an obligatory space.
 The important part is that the **identifiers have to exactly match** the respective **file names**.
-While the address `https://topology.pi-base.org/spaces/S4` means the same as `https://topology.pi-base.org/spaces/S000004`, writting
+While the address `https://topology.pi-base.org/spaces/S4` means the same as `https://topology.pi-base.org/spaces/S000004`, writing
 `S4` as a space identifier in a database entry will cause an error. A correct identifier always consists of a letter and 6 digits.
 
 ### List of references
@@ -19,32 +19,32 @@ For books and articles it is recommended to indicate the author(s) and year of p
 $\pi$-Base accepts the following types of links:
 * `doi:` DOI identifiers (the part after `https://doi.org/`) 
 * `mr:` review number from [MathSciNet](https://mathscinet.ams.org/). Note that you should **remove leading zeros**.
-* `zb:` [zbMath](https://zbmath.org/) identfier. In the header it should be in **quotation marks** (e.g. `zb: "0386.54001"`). Since zbMath is an open access database it is **recommended** form of citation, whenever possible. DOIs are acceptable if they are not linked on zbMath and provide a download of the text.
-* `wikipedia:` name of a Wikipedia page, e.g. `Group_(mathematics)`. The name convention is `name: Group on Wikipedia`.
-* `mathse:` numbers of questions/answers on [Mathematics StackExchange](https://math.stackexchange.com/).
-Decide whether you cite the question or the answer and pick the appropriate number. For an answer the `name:` has commonly the form `Answer to "To be, or not to be?"`. Number of an answer can be found by clicking *Cite* underneath.
-* `mo:` [MathOverflow](https://mathoverflow.net/) questions/answers. The same rules as above apply.
+* `zb:` [zbMath](https://zbmath.org/) identifier. In the header it should be in **quotation marks** (e.g. `zb: "0386.54001"`). Since zbMath is an open access database it is the **recommended** form of citation, whenever possible. DOIs are acceptable if they are not linked from zbMath and provide a download of the text.
+* `wikipedia:` name of a Wikipedia page, e.g. `Alexandrov_topology`. The corresponding name convention is `name: Alexandrov topology on Wikipedia`.
+* `mathse:` numeric id of questions/answers on [Mathematics StackExchange](https://math.stackexchange.com/).
+If the question itself is directly relevant to what we want to show, we use the numeric id of the question itself and the `name` field will have the title of the mathse post (`name: To be, or not to be?`).  Otherwise, we can refer to a specific answer to the mathse post. The numeric id of that specific answer can be found be clicking on *Share* below the answer; and the `name: ` value will have the form `Answer to "To be, or not to be?"` (note the double quotes).
+* `mo:` [MathOverflow](https://mathoverflow.net/) questions/answers. The same rules as `mathse` apply.
 
-There is no general `url` or `href`.
+There is no general `url` or `href` reference tag.
 
-**Note** that both items for the reference (`name` and `doi`/`zb`/`mathse`/...) have to share the same size of indent.
+**Note** that both items for the reference (`name` and `doi`/`zb`/`mathse`/...) have to be lined up with the same identation.
 
 ### Links and references in the main text
 
-Sources can be referenced in text by providing it in **double brackets** `{{type:id}}`.
-Do not put space after the colon. You do not use quotation marks there as well.
-E.g. `{{zb:0386.54001}}` is the way to insert a link to *Counterexamples in topology* to the text.
-**References** cited in main body **should appear on the list in the header**.
+Sources can be referenced in the text by providing it in **double brackets** `{{type:id}}`.
+Do not put a space after the colon. Do not use quotation marks there either.
+E.g. `{{zb:0386.54001}}` is the way to insert a link to *Counterexamples in topology* in the text.
+**References** cited in the main body **should appear in the `refs` list in the header**.
 
 In the text you can refer to other spaces/properties/theorems by typing `{S25}`, `{P53}` or `{T89}` (in **single backets**).
-Refering to spaces known to $\pi$-Base via links of this form is preferred over typing their names.
-You can cite also the fact whether certain space satisfies given property by using `{S64|P133}`.
+Referring to spaces known to $\pi$-Base via links of this form is preferred over typing their names.
+You can cite also the fact whether a certain space satisfies or does not satisfy a given property by using `{S64|P133}`.
 
-To add other link you can use general Markdown notation `[link text](https://the.url/address)`. The common use of it is to
-reference $\pi$-Base search, like in [Theorem 746](https://topology.pi-base.org/theorems/T000746) or [Theorem 773](https://topology.pi-base.org/theorems/T000773). We use link of the form `[(Explore)](...)`.
- 
+To add any other link you can use general Markdown notation `[link text](https://the.url/address)`. One common use of it is to
+reference a $\pi$-Base search to show a chain of implications that pi-base is already aware of.  We use a link of the form `[(Explore)](...)`.
+(See [here](https://topology.pi-base.org/theorems/T000746) for an example of this usage.)
 
-You can **test the links** of all (supported) types in the [preview window](https://topology.pi-base.org/dev/preview). It does not allow you to test the header (e.g. the `refs:` section), though.
+You can **test the links** of all (supported) types in the [preview window](https://topology.pi-base.org/dev/preview), accessible from the *Advanced* tab on the pi-base web site. It does not allow you to test the header (e.g. the `refs:` section), though.
 
 
 ### File organisation
