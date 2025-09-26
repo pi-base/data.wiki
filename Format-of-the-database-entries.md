@@ -34,7 +34,7 @@ There is no general `url` or `href`.
 Sources can be referenced in text by providing it in **double brackets** `{{type:id}}`.
 Do not put space after the colon. You do not use quotation marks there as well.
 E.g. `{{zb:0386.54001}}` is the way to insert a link to *Counterexamples in topology* to the text.
-References cited in main body should appear on the list in the header.
+**References** cited in main body **should appear on the list in the header**.
 
 In the text you can refer to other spaces/properties/theorems by typing `{S25}`, `{P53}` or `{T89}` (in **single backets**).
 Refering to spaces known to $\pi$-Base via links of this form is preferred over typing their names.
@@ -100,7 +100,7 @@ then:
 
 By definition.
 ```
-The above example is [the theorem](https://topology.pi-base.org/theorems/T000456) that *countable* and *not finite* is *countably infinite*.
+The above example is [the theorem](https://topology.pi-base.org/theorems/T000456) that *countable* (P57) and *not finite* (P78) is *countably infinite* (P181).
 
 #### Spaces
 Are represented by subfolders of the `spaces` directory. Folder's name has to equal spaces' id.
@@ -110,7 +110,7 @@ For spaces appearing in *Counterexamples in topology* the optional entry `counte
 #### Traits
 Information whether a space has certain property is provided in a file stored in the subfolder `properties` of the spaces' folder.
 The entry deciding property no.3 for space no.99 has to be stored in the file `spaces/S000099/properties/P000003.md`.
-Parameters `spaces:` and `property:` have to exactly match ids of the space and the property, respectively.
+Parameters `space:` and `property:` have to exactly match ids of the space and the property, respectively.
 The latter also coincides with the file name (without extension). 
 ```
 ---
