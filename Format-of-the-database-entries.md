@@ -50,11 +50,12 @@ You can **test the links** of all (supported) types in the [preview window](http
 ### File organisation
 
 It is quite straightforward and intuitive. Currently most (if not all) new files are created by copying
-and modifying the existing ones. The most common mistake is probably forgetting about unifying file name with the respective identifier.
+and modifying existing ones.
+The most common mistake is probably forgetting to update the respective identifier to match the file name.
 
 #### Properties
-Properties (types of traits) have their files in `properties` folder of the repository.
-File name is just property's identifier (`uid:`) with the `.md` extension.
+Each property (type of traits) has its own file in the `properties` folder of the repository.
+The file name is just the property's identifier (`uid:`) with the `.md` extension.
 
 ```
 ---
@@ -80,12 +81,13 @@ Defined in 14.1 of {{zb:1052.54001}}.
 - This property is hereditary.
 ```
 The meta-properties section is optional.
-More about these entries you can find [here](https://github.com/pi-base/data/wiki/Conventions-and-Style#meta-properties).
+You can find more about it [here](https://github.com/pi-base/data/wiki/Conventions-and-Style#meta-properties).
 
 
 #### Theorems
-Each theorem has its own file in `theorems` folder. They do not have names or aliases but the statement consisting of `if:` and `then:` parts.
-If there is only one assumption, we do not need `and:` operator (example: `theorems/T000012.md`).
+Each theorem has its own file in the `theorems` folder. Theorems do not have names or aliases,  but a statement consisting of `if:` and `then:` parts.
+The `and:` operator is not needed if there is only one hypothesis
+(see for example `theorems/T000012.md`).
 
 ```
 ---
@@ -100,18 +102,18 @@ then:
 
 By definition.
 ```
-The above example is [the theorem](https://topology.pi-base.org/theorems/T000456) that *countable* (P57) and *not finite* (P78) is *countably infinite* (P181).
+The above example is [the theorem](https://topology.pi-base.org/theorems/T000456) that *countable* (P57) and *not finite* (P78) imply *countably infinite* (P181).
 
 #### Spaces
-Are represented by subfolders of the `spaces` directory. Folder's name has to equal spaces' id.
-The description is provided in the file named `README.md` which is very similar to definition of property.
-For spaces appearing in *Counterexamples in topology* the optional entry `counterexamples_id:` appears.
+Are represented by subfolders of the `spaces` directory. Each folder's name has to equal the space's id.
+The description of each space is provided in a file named `README.md` with a format similar to property definitions.
+For spaces appearing in *Counterexamples in topology* there can be an optional tag `counterexamples_id:`.
 
 #### Traits
-Information whether a space has certain property is provided in a file stored in the subfolder `properties` of the spaces' folder.
-The entry deciding property no.3 for space no.99 has to be stored in the file `spaces/S000099/properties/P000003.md`.
-Parameters `space:` and `property:` have to exactly match ids of the space and the property, respectively.
-The latter also coincides with the file name (without extension). 
+Information whether a certain property is true or false for a given space is provided in a file stored in the subfolder `properties` of the space's folder.
+The entry deciding property P3 for space S99 has to be stored in the file `spaces/S000099/properties/P000003.md`.
+The parameters `space:` and `property:` have to exactly match the ids of the space and of the property, respectively.
+The latter also coincides with the file name (without extension).
 ```
 ---
 space: S000064
