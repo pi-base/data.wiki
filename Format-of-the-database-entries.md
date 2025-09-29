@@ -2,7 +2,7 @@ On this page we provide some practical information about the format of data file
 
 ### Header
 
-Each entry (data file) starts with the header providing essential information about the space, poperty or theorem
+Each entry (data file) starts with the header providing essential information about the space, property or theorem
 allowing it to be used in the deduction engine. Header starts and ends with the line containing just `---`.
 Usually after the header there is also a blank line in the file.
 In general, any entry in the header starts with a tag followed by a colon and the value after an obligatory space.
