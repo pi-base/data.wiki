@@ -17,9 +17,10 @@ Each citation on the list starts with `-` and consists of two lines. The `name:`
 For books and articles it is recommended to indicate the author(s) and year of publication in parentheses (e.g. `General Topology (Engelking, 1989)`).
 
 $\pi$-Base accepts the following types of links:
+* `zb:` [zbMath](https://zbmath.org/) identifier. In the header it should be in **quotation marks** (e.g. `zb: "0386.54001"`).
+    * Since zbMath is an open access database it is the **recommended** form of citation, whenever possible. DOIs are acceptable if they are not linked from zbMath and provide a download of the text.
 * `doi:` DOI identifiers (the part after `https://doi.org/`) 
 * `mr:` review number from [MathSciNet](https://mathscinet.ams.org/). Note that you should **remove leading zeros**.
-* `zb:` [zbMath](https://zbmath.org/) identifier. In the header it should be in **quotation marks** (e.g. `zb: "0386.54001"`). Since zbMath is an open access database it is the **recommended** form of citation, whenever possible. DOIs are acceptable if they are not linked from zbMath and provide a download of the text.
 * `wikipedia:` name of a Wikipedia page, e.g. `Alexandrov_topology`. The corresponding name convention is `name: Alexandrov topology on Wikipedia`.
 * `mathse:` numeric id of questions/answers on [Mathematics StackExchange](https://math.stackexchange.com/).
 If the question itself is directly relevant to what we want to show, we use the numeric id of the question itself and the `name` field will have the title of the mathse post (`name: To be, or not to be?`).  Otherwise, we can refer to a specific answer to the mathse post. The numeric id of that specific answer can be found be clicking on *Share* below the answer; and the `name: ` value will have the form `Answer to "To be, or not to be?"` (note the double quotes).
