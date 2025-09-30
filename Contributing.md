@@ -1,11 +1,5 @@
 You'll need to log in or [join GitHub](https://www.github.com/join/) to contribute.
 
-## Video tutorial
-
-[![screenshot of video](https://github.com/user-attachments/assets/2df47307-8edc-4b9c-b322-8a12d3669df3)](https://www.youtube.com/watch?v=5xkn3itId_Y)
-
-[View on YouTube](https://www.youtube.com/watch?v=5xkn3itId_Y)
-
 ## Discussions
 
 Not sure where to begin? Head over to our [Discussion board](https://github.com/pi-base/data/discussions) and start a new thread!
