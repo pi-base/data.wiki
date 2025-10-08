@@ -1,6 +1,8 @@
 # Notation
 
-In property descriptions and in proofs of theorems, we often $X$ to implicitly denote the space being discussed.
+In property descriptions and in proofs of theorems, we often use $X$ to implicitly denote the space being discussed.
+
+When providing the proof of a theorem of the form `A + B implies C`, we usually make the standard assumption that `A` and `B` hold for the space $X$.  So there is no need to explicitly state it, unless the proof is by contradiction or by contraposition.
 
 # Separation axioms
 
