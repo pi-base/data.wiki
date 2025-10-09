@@ -2,7 +2,7 @@
 
 In property descriptions and in proofs of theorems, we often use $X$ to implicitly denote the space being discussed.
 
-When providing the proof of a theorem, for example `A + B implies C`, we usually make the implicit assumption that the hypotheses, `A` and `B` in the example, hold for the space $X$.  So there is no need to explicitly state it, unless the proof is by contradiction or contraposition.
+When providing the proof of a theorem, for example `A + B implies C`, we usually make the implicit assumption that the hypotheses, `A` and `B` in the example, hold for the space $X$.  So there is no need to explicitly state it up front, unless the proof is by contradiction or contraposition.
 
 # Separation axioms
 
