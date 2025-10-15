@@ -24,6 +24,9 @@ Back at github.com you can see the new branch and confirm it compiled.
 You can now also use the new branch name you created to preview the pull request at
 https://topology.pi-base.org/dev
 
+- If that doesn't work, try replacing the "Host" URL with
+  `https://pi-base-bundles.s3.us-east-2.amazonaws.com` instead.
+
 ![image](https://github.com/pi-base/data/assets/1559632/7a7e425c-3930-4b90-b449-2140afe72850)
 
 ![image](https://github.com/pi-base/data/assets/1559632/2e1f838a-d449-46b1-b5ed-54ba26cc1fe6)
