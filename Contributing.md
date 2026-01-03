@@ -53,7 +53,7 @@ on the pi-base/data repository, so they are available to preview using https://t
 
 We encourage the use of labels for pull requests and issues. Namely, if you add a space, it is good to add the ```space``` label and so on.
 
-The ```easy``` label is meant for pull requests that can be reviewed quickly, for example: Fixing typos, add some simple traits, add a theorem which is immediate from the definitions...
+The ```easy``` label is meant for pull requests that can be reviewed quickly, for example: Fixing typos, add some simple traits, add a theorem which is immediate from the definitions, etc..
 In particular, the ```easy``` should **not** be applied when adding a new space or property or some proof needs outside reading (i.e. references a paper).
 
 ## References
