@@ -82,3 +82,13 @@ is owned by Steven Clontz and James Dabbs and licensed for free public use under
 you agree that you grant Steven Clontz and James Dabbs an unlimited non-exclusive license
 to use your contribution as part of the pi-Base data repository.
 Please see [LICENSE.md](https://github.com/pi-base/data/blob/master/LICENSE.md) for details.
+
+# AI Policy
+
+The $\pi$-Base community has adopted the following policy on the use of AI/LLMs (adapted from [mathlib](https://leanprover-community.github.io/contribute/index.html#use-of-ai)'s policy):
+
+Using artificial intelligence tools to generate code is becoming more and more common. While this can be practical, their use also poses ethical, ecological, legal and social concerns. We recognise that there are strong differences in opinion on this topic, and do not enforce a strict ban. That said, while individual action alone will not address these concerns, we ask you to consider the effects of your AI use and if it is truly necessary.
+
+If you use artificial intelligence (such as, by using github's copilot mode, asking an LLM like ChatGPT or using an agent like Codex, Claude or Gemini), please explain this in the PR description. Explain which tool(s) you used and how you used it. This provides useful context for reviewers: tools make different mistakes than humans, so knowing this makes it easier to spot common errors.
+
+In particular, submissions that are the unedited output of an AI tool will be closed without review. These tools should be used only to provide a starting point for a contribution, or possibly to help with editing. However, contributions should ultimately be the work of a human who understands and can vouch for their work.
