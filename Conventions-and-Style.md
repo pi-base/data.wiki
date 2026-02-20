@@ -49,7 +49,7 @@ Of course whenever a property is said to be hereditary with respect to e.g. open
 
 See also the thread [#1071](https://github.com/pi-base/data/issues/1071).
 
-### Notation advices
+# Notation advice
 
 - Whenever dealing with intervals and **pairs** (tuples), the latter should be better denoted by $\langle x, y\rangle$ (`\langle` and `rangle`) than $(x,y)$.
 If there is no need to care about the intervals, standard pair notation can be used.
