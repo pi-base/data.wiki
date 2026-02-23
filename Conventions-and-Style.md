@@ -40,6 +40,8 @@ At this moment $\pi$-Base does not support *meta-properties* but we collect them
 1. If each point has a neighborhood with the property, $X$ also has the property.
 1. If $X$ is covered by countably many subspaces, each having the property, then so does $X$.
 
+1. If each path component of $X$ has the property, then so does $X$.
+
 If the justification is non-trivial, it is good to provide a reference (in parentheses after the meta-property).  If the justification is straightforward, there is no need to provide one.
 
 On some occasions analogous negative statements (e.g. *This property is not hereditary with respect to open sets*) may be of interest.
