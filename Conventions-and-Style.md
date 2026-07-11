@@ -20,7 +20,7 @@ Use "locally P" when the P neighborhoods form a neighborhood base, and (when not
 
 # Meta-properties
 
-At this moment $\pi$-Base does not support *meta-properties* but we collect them on property pages for the use in proofs and also for the visitors as additional mathematical facts. Below you can find the list of currently tracked meta-properties and their standardised phrasing:
+At this moment $\pi$-Base does not support *meta-properties* but we collect them on property pages for the use in proofs and also for the visitors as additional mathematical facts. Below you can find the list of currently tracked meta-properties and their standardized phrasing:
 
 1. This property is hereditary.
 1. This property is hereditary with respect to open sets.
