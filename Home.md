@@ -1,6 +1,6 @@
 Welcome to the `pi-base/data` wiki!
 
-Need a question answered that's not here on the wiki? [Ask it in our Discussion forum.](https://github.com/pi-base/data/discussions)
+Need a question answered that's not here on the wiki? [Ask it in our Zulip](https://code4math.zulipchat.com/#narrow/channel/416467-pi-base) or [open an Issue](https://github.com/pi-base/data/issues).
 
 ## Video Tutorial (2025 Sep 29)
 
